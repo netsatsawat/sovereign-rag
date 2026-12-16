@@ -7,7 +7,7 @@
 > repo.
 
 Banks, hospitals, telcos (telecommunications companies) and governments,
-the organizations I've spent 16 years with, often can't send their documents
+the organizations I've spent more than 15 years with, often can't send their documents
 to a cloud service. Their data
 can't leave the building. So this study ran every model on one machine, with
 no account or API key anywhere. It asked the three questions vendors usually
